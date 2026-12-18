@@ -26,6 +26,7 @@
 <br>Рисунок 3 - Условие задания часть 3
 <br>
 Код:
+
 ```
 #include <iostream>
 #include <vector>
@@ -173,6 +174,7 @@ int main() {
     return 0;
 }
 ```
+
 <br><br>
 <img width="463" height="370" alt="image" src="https://github.com/user-attachments/assets/665aa6e3-0389-499d-ae0c-57211aede56f" />
 <br>Рисунок 4 - Вывод кода
